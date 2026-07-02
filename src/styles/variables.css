@@ -1,0 +1,89 @@
+/* Design System and Variables */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Fonts */
+  --font-primary: 'Outfit', sans-serif;
+  --font-secondary: 'Plus Jakarta Sans', sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.15);
+  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.2);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2.5rem;
+  --spacing-xl: 4rem;
+
+  /* DARK THEME (Default) */
+  --bg-primary: hsl(224, 25%, 10%);
+  --bg-secondary: hsl(222, 20%, 15%);
+  --bg-tertiary: hsl(223, 20%, 20%);
+  --bg-glass: rgba(15, 23, 42, 0.65);
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-focus: hsl(250, 80%, 65%);
+  
+  --text-primary: hsl(0, 0%, 98%);
+  --text-secondary: hsl(215, 15%, 75%);
+  --text-muted: hsl(215, 10%, 55%);
+  
+  --primary: hsl(250, 80%, 60%);
+  --primary-hover: hsl(250, 85%, 65%);
+  --primary-light: rgba(99, 102, 241, 0.15);
+  --primary-gradient: linear-gradient(135deg, hsl(250, 80%, 60%) 0%, hsl(280, 80%, 55%) 100%);
+  
+  --accent: hsl(38, 95%, 55%); /* Gold / Amber */
+  --accent-hover: hsl(38, 100%, 60%);
+  --accent-light: rgba(245, 158, 11, 0.15);
+  
+  --success: hsl(142, 70%, 45%);
+  --success-light: rgba(16, 185, 129, 0.15);
+  --danger: hsl(350, 75%, 50%);
+  --danger-light: rgba(239, 68, 68, 0.15);
+  
+  --glass-blur: blur(16px);
+}
+
+/* LIGHT THEME OVERRIDES */
+[data-theme='light'] {
+  --bg-primary: hsl(210, 20%, 98%);
+  --bg-secondary: hsl(0, 0%, 100%);
+  --bg-tertiary: hsl(210, 16%, 93%);
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-focus: hsl(250, 80%, 55%);
+  
+  --text-primary: hsl(224, 25%, 12%);
+  --text-secondary: hsl(220, 15%, 35%);
+  --text-muted: hsl(220, 10%, 55%);
+  
+  --primary: hsl(250, 75%, 55%);
+  --primary-hover: hsl(250, 80%, 50%);
+  --primary-light: rgba(99, 102, 241, 0.1);
+  --primary-gradient: linear-gradient(135deg, hsl(250, 75%, 55%) 0%, hsl(280, 70%, 50%) 100%);
+  
+  --accent: hsl(38, 90%, 45%);
+  --accent-hover: hsl(38, 95%, 50%);
+  --accent-light: rgba(217, 119, 6, 0.1);
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.08);
+  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.1);
+}
